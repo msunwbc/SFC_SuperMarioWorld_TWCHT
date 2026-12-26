@@ -1,6 +1,10 @@
 1990 SFC Super Mario World 台灣中文版<br>
 スーパーマリオワールド<br>
 超級瑪利歐世界 台灣中文版<br>
+
+2026/12/27 v1.1
+修正畫面錯亂bug
+
 來源CRC32 是：<br>
 0EC0DDAC<br>
 MD5 是 4e4f8f4cfdaabffdde20c8053202d4f0<br>
