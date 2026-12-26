@@ -1,4 +1,6 @@
-SFC Super Mario World 台灣中文版
+1990 SFC Super Mario World 台灣中文版
+スーパーマリオワールド
+超級瑪利歐世界 台灣中文版
 <img width="300" height="240" alt="2026-12-26 11-16-50 mpg_20261226_145915 183" src="https://github.com/user-attachments/assets/ca1f5e31-1dda-41df-af1d-4d378c7d89a1" />
 <img width="300" height="240" alt="2026-12-26 11-16-50 mpg_20261226_145909 608" src="https://github.com/user-attachments/assets/90f64a2a-8ea7-42c3-ab17-23c13fd40b3c" />
 <img width="300" height="240" alt="2026-12-26 11-16-50 mpg_20261226_145904 311" src="https://github.com/user-attachments/assets/2054943e-4aff-4133-bc01-e7a80538bfdc" />
