@@ -4,6 +4,6 @@ SFC Super Mario World 台灣中文版
 <img width="300" height="240" alt="2026-12-26 11-16-50 mpg_20261226_145904 311" src="https://github.com/user-attachments/assets/2054943e-4aff-4133-bc01-e7a80538bfdc" />
 <img width="300" height="240" alt="2026-12-26 11-16-50 mpg_20261226_145857 687" src="https://github.com/user-attachments/assets/8622623e-7a2f-40aa-8236-efeebe5e1992" />
 <img width="300" height="240" alt="2026-12-26 11-16-50 mpg_20261226_145853 120" src="https://github.com/user-attachments/assets/03ed40ae-a590-4fa2-a1b9-f4fb443d15dd" />
-<img width="300" height="240" alt=""2026-12-26 11-16-50 mpg_20261226_145851 895" src="https://github.com/user-attachments/assets/1c129eec-9088-4004-9368-ab4c58a8951b" />
+<img width="300" height="240" alt="2026-12-26 11-16-50 mpg_20261226_145851 895" src="https://github.com/user-attachments/assets/1c129eec-9088-4004-9368-ab4c58a8951b" />
 <img width="300" height="240" alt="2026-12-26 11-16-50 mpg_20261226_145848 639" src="https://github.com/user-attachments/assets/23a839a1-8c51-46ed-8c9b-3857888ef7b2" />
 <img width="300" height="240" alt="2026-12-26 11-16-50 mpg_20261226_145845 046" src="https://github.com/user-attachments/assets/7f4a14c4-df27-40ec-a839-5161566baf8c" />
