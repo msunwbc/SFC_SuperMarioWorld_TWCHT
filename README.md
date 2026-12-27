@@ -14,4 +14,3 @@
 <img width="440" height="240" alt="2026-12-26 11-16-50 mpg_20261226_145909 608" src="https://github.com/user-attachments/assets/90f64a2a-8ea7-42c3-ab17-23c13fd40b3c" /><br>
 <img width="440" height="240" alt="2026-12-26 11-16-50 mpg_20261226_145904 311" src="https://github.com/user-attachments/assets/2054943e-4aff-4133-bc01-e7a80538bfdc" /><br>
 <img width="440" height="240" alt="2026-12-26 11-16-50 mpg_20261226_145857 687" src="https://github.com/user-attachments/assets/8622623e-7a2f-40aa-8236-efeebe5e1992" /><br>
-<img width="440" height="240" alt="2026-12-26 11-16-50 mpg_20261226_145853 120" src="https://github.com/user-attachments/assets/03ed40ae-a590-4fa2-a1b9-f4fb443d15dd" /><br>
