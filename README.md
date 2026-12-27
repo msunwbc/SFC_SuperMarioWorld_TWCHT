@@ -7,10 +7,6 @@
 2026/12/27 v1.2<br>
 修正文字翻譯<br>
 
-來源CRC32 是：<br>
-0EC0DDAC<br>
-MD5 是 4e4f8f4cfdaabffdde20c8053202d4f0<br>
-
 <img width="440" height="240" alt="2026-12-26 11-16-50 mpg_20261226_145845 046" src="https://github.com/user-attachments/assets/7f4a14c4-df27-40ec-a839-5161566baf8c" /><br>
 <img width="440" height="240" alt="2026-12-26 11-16-50 mpg_20261226_145851 895" src="https://github.com/user-attachments/assets/1c129eec-9088-4004-9368-ab4c58a8951b" /><br>
 <img width="440" height="240" alt="2026-12-26 11-16-50 mpg_20261226_145848 639" src="https://github.com/user-attachments/assets/23a839a1-8c51-46ed-8c9b-3857888ef7b2" /><br>
